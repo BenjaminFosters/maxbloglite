@@ -57,7 +57,7 @@ a {
     width: 90%;
     margin-left: auto;
     margin-right: auto;
-    padding-bottom: 90px;
+    padding-bottom: 60px;
     height: 50%;
 }
 
@@ -231,6 +231,16 @@ a {
 
 #about-page p {
     width: 90%;
+}
+
+/* Easter eggs :3 */
+#nyan-max {
+    height: 40px;
+    display: none;
+    position: fixed;
+    image-rendering: pixelated;
+    top: calc(100vh - 40px);
+    left: -65px;
 }
 
 /* I might want to add another css file for custom text sizing on posts*/
